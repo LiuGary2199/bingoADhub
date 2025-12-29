@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using System;
@@ -227,6 +227,7 @@ public class ADMedical : MonoBehaviour
         }
 
         // 上报ecpm
+        AdSceneManager.Instance.PlaySDK();
         CashOutManager.CatPlethora().ReportEcpm(adInfo, TycoonToSeriesData.request_id, "REWARD");
     }
 
@@ -366,6 +367,7 @@ public class ADMedical : MonoBehaviour
         RodeoToSuitOperate(ADType.Interstitial);
         TallCouldFungal.CatPlethora().WaveCould("9107", InterventionBoule);
         // 上报ecpm
+        AdSceneManager.Instance.PlaySDK();
         CashOutManager.CatPlethora().ReportEcpm(adInfo, SalinizationToSeriesEarn.request_id, "INTER");
     }
 
@@ -389,6 +391,7 @@ public class ADMedical : MonoBehaviour
         if (rewardVideoReady)
         {
             // 打点
+            AdSceneManager.Instance.StopSDK();
             ImposeBoule = index;
             TallCouldFungal.CatPlethora().WaveCould("9002", index);
             SpeckMedical.CatPlethora().CapAPush("WatchAds", 1);
@@ -466,6 +469,7 @@ public class ADMedical : MonoBehaviour
                 point += customIndex.ToString().PadLeft(2, '0');
             }
             InterventionBoule = point;
+            AdSceneManager.Instance.StopSDK();
             TallCouldFungal.CatPlethora().WaveCould("9102", point);
             string placement = point + "_" + InterventionGlistenCook;
             SalinizationToSeriesEarn.placement_id = placement;
