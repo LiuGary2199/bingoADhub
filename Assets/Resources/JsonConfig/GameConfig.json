@@ -1,0 +1,275 @@
+{
+  "gameConfigData": {
+    "cardFinishBingoCount": 4,
+    "ballCountInAGame": 27,
+    "maxActiveBallCount": 5,
+    "ballTimeIntervalForSeconds": 6,
+    "maxEnergyCounting": 5,
+    "passGameNeedBingoCount_1card": 3,
+    "passGameNeedBingoCount_2card": 2,
+    "passGameNeedBingoCount_4card": 1,
+    "minSlotsSum": 100,
+    "maxSlotsSum": 110,
+    "isQuickRewards10Percent": "false",
+    "quickRewardsData": {
+      "QuickReward_1": {
+        "id": "QuickReward_1",
+        "type": "Turntable",
+        "weight": 1
+      }
+    },
+    "bingoRewardData": {
+      "BingoReward_1": {
+        "id": "BingoReward_1",
+        "type": "Coins",
+        "number": 100,
+        "weight": 5
+      },
+      "BingoReward_2": {
+        "id": "BingoReward_2",
+        "type": "Diamonds",
+        "number": 20,
+        "weight": 80
+      },
+      "BingoReward_3": {
+        "id": "BingoReward_3",
+        "type": "ScratchCard",
+        "number": 2,
+        "weight": 15
+      }
+    },
+    "turntableRewardType": {
+      "1card": {
+        "TurntableReward_1": {
+          "rewardId": "TurntableReward_1",
+          "rewardType": "Coins",
+          "rewardNumber": 100,
+          "rewardWeight": 15
+        },
+        "TurntableReward_2": {
+          "rewardId": "TurntableReward_2",
+          "rewardType": "Diamonds",
+          "rewardNumber": 40,
+          "rewardWeight": 80
+        },
+        "TurntableReward_3": {
+          "rewardId": "TurntableReward_3",
+          "rewardType": "Daub",
+          "rewardNumber": 1,
+          "rewardWeight": 5
+        }
+      },
+      "2card": {
+        "TurntableReward_1": {
+          "rewardId": "TurntableReward_1",
+          "rewardType": "Coins",
+          "rewardNumber": 100,
+          "rewardWeight": 10
+        },
+        "TurntableReward_2": {
+          "rewardId": "TurntableReward_2",
+          "rewardType": "Diamonds",
+          "rewardNumber": 40,
+          "rewardWeight": 70
+        },
+        "TurntableReward_3": {
+          "rewardId": "TurntableReward_3",
+          "rewardType": "Daub",
+          "rewardNumber": 1,
+          "rewardWeight": 20
+        }
+      },
+      "4card": {
+        "TurntableReward_1": {
+          "rewardId": "TurntableReward_1",
+          "rewardType": "Coins",
+          "rewardNumber": 100,
+          "rewardWeight": 10
+        },
+        "TurntableReward_2": {
+          "rewardId": "TurntableReward_2",
+          "rewardType": "Diamonds",
+          "rewardNumber": 40,
+          "rewardWeight": 60
+        },
+        "TurntableReward_3": {
+          "rewardId": "TurntableReward_3",
+          "rewardType": "Daub",
+          "rewardNumber": 2,
+          "rewardWeight": 30
+        }
+      }
+    },
+    "turntableMultiData": {
+      "Coins": [
+        {
+          "multi": 1,
+          "weight": 1
+        },
+        {
+          "multi": 2,
+          "weight": 0
+        }
+      ],
+      "Diamonds": [
+        {
+          "multi": 1,
+          "weight": 1
+        },
+        {
+          "multi": 2,
+          "weight": 0
+        }
+      ],
+      "Daub": [
+        {
+          "multi": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "specialGridPercentage": [
+      40,
+      30,
+      20
+    ],
+    "specialGridList": {
+      "1card": {
+        "diamondsWeight": 3,
+        "coinsWeight": 1,
+        "scratchCardWeight": 0
+      },
+      "2card": {
+        "diamondsWeight": 3,
+        "coinsWeight": 1,
+        "scratchCardWeight": 0
+      },
+      "4card": {
+        "diamondsWeight": 3,
+        "coinsWeight": 1,
+        "scratchCardWeight": 0
+      }
+    },
+    "rewardsNumber": {
+      "diamondsRewardNumber": 10,
+      "coinsRewardNumber": 10,
+      "scratchCardRewardNumber": 1
+    },
+    "minNumberInBalls": {
+      "1ball": 17,
+      "2ball": 23,
+      "4ball": 27
+    },
+    "slotsMultipliers": {
+      "SlotsMultiplier_1": {
+        "id": "SlotMultiplier_1",
+        "multi": 1,
+        "weight": 30
+      },
+      "SlotsMultiplier_2": {
+        "id": "SlotMultiplier_2",
+        "multi": 2,
+        "weight": 65
+      },
+      "SlotsMultiplier_3": {
+        "id": "SlotMultiplier_3",
+        "multi": 3,
+        "weight": 5
+      }
+    }
+  },
+  "scratchCardData": {
+    "maxCount": 100,
+    "scratchCardRewards": {
+      "ScratchCardRewards_1": {
+        "id": "ScratchCardRewards_1",
+        "type": "None",
+        "count": 0,
+        "weight": 10
+      },
+      "ScratchCardRewards_2": {
+        "id": "ScratchCardRewards_2",
+        "type": "Diamonds",
+        "count": 10,
+        "weight": 50
+      },
+      "ScratchCardRewards_3": {
+        "id": "ScratchCardRewards_3",
+        "type": "BingoCard",
+        "count": 1,
+        "weight": 25
+      },
+      "ScratchCardRewards_4": {
+        "id": "ScratchCardRewards_4",
+        "type": "Coins",
+        "count": 100,
+        "weight": 15
+      }
+    }
+  },
+  "storeItemsData": {
+    "storeItems": [
+      {
+        "itemType": "CardBunch",
+        "number": 1,
+        "currencyType": "WatchAd",
+        "price": 0
+      },
+      {
+        "itemType": "CardBunch",
+        "number": 1,
+        "currencyType": "Coins",
+        "price": 200
+      },
+      {
+        "itemType": "CardBunch",
+        "number": 3,
+        "currencyType": "Coins",
+        "price": 500
+      },
+      {
+        "itemType": "CardBunch",
+        "number": 10,
+        "currencyType": "Coins",
+        "price": 1500
+      }
+    ]
+  },
+  "dailyTaskData": {
+    "dailyTasksCount": 3,
+    "dailyTasksRewardType": {
+      "Coins": {
+        "rewardType": "Coins",
+        "minRewardCount": 300,
+        "maxRewardCount": 300,
+        "weight": 25
+      },
+      "Diamonds": {
+        "rewardType": "Diamonds",
+        "minRewardCount": 100,
+        "maxRewardCount": 100,
+        "weight": 50
+      },
+      "BingoCard": {
+        "rewardType": "BingoCard",
+        "minRewardCount": 3,
+        "maxRewardCount": 3,
+        "weight": 25
+      }
+    },
+    "dailyTasksNumber": {
+      "PlayCards": {
+        "minDailyTasksCount": 10,
+        "maxDailyTasksCount": 10
+      },
+      "FinishBingos": {
+        "minDailyTasksCount": 15,
+        "maxDailyTasksCount": 15
+      },
+      "WatchAds": {
+        "minDailyTasksCount": 10,
+        "maxDailyTasksCount": 10
+      }
+    }
+  }
+}

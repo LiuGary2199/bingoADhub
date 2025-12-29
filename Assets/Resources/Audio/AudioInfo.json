@@ -1,0 +1,522 @@
+{
+  "Sound_GoldCoin": {
+    "name": "Sound_GoldCoin",
+    "volume": 0.333333343267441,
+    "filePath": "Audio/UIMusic/Vigor_LackVary"
+  },
+  "Sound_OneArmBandit": {
+    "name": "Sound_OneArmBandit",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Vigor_BedInkMotion"
+  },
+  "Sound_PopShow": {
+    "name": "Sound_PopShow",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Vigor_RotAvid"
+  },
+  "Sound_UIButton": {
+    "name": "Sound_UIButton",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Vigor_UISenior"
+  },
+  "Sound_BGM": {
+    "name": "Sound_BGM",
+    "volume": 1.0,
+    "filePath": "Audio/SceneMusic/Vigor_BGM"
+  },
+  "BGM_Main": {
+    "name": "BGM_Main",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/BGM_Alga"
+  },
+  "BGM_Game": {
+    "name": "BGM_Game",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/BGM_Easy"
+  },
+  "SFX_ReadyGo": {
+    "name": "SFX_ReadyGo",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_SmiteHe"
+  },
+  "SFX_Duab": {
+    "name": "SFX_Duab",
+    "volume": 1.0,
+    "filePath": "Audio/SceneMusic/SFX_Head"
+  },
+  "SFX_BingoAct": {
+    "name": "SFX_BingoAct",
+    "volume": 1.0,
+    "filePath": "Audio/SceneMusic/SFX_FocusMat"
+  },
+  "SFX_Bingo": {
+    "name": "SFX_Bingo",
+    "volume": 1.0,
+    "filePath": "Audio/SceneMusic/SFX_Focus"
+  },
+  "SFX_GetCoin": {
+    "name": "SFX_GetCoin",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_CatVary"
+  },
+  "SFX_GetDiamond": {
+    "name": "SFX_GetDiamond",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_CatMisdeed"
+  },
+  "SFX_GetScratch": {
+    "name": "SFX_GetScratch",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_CatAscribe"
+  },
+  "SFX_GetBingoCard": {
+    "name": "SFX_GetBingoCard",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_CatFocusEasy"
+  },
+  "SFX_RoundOver": {
+    "name": "SFX_RoundOver",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_ThickBath"
+  },
+  "SFX_Retry": {
+    "name": "SFX_Retry",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_Preen"
+  },
+  "SFX_QuickEnergy": {
+    "name": "SFX_QuickEnergy",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_PearlSunlit"
+  },
+  "SFX_WandSwitch": {
+    "name": "SFX_WandSwitch",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_Wood&Willow"
+  },
+  "SFX_PickPoker": {
+    "name": "SFX_PickPoker",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_PeckDiver"
+  },
+  "SFX_SlotsRotate": {
+    "name": "SFX_SlotsRotate",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_BraceDivine"
+  },
+  "SFX_SlotsGetReward": {
+    "name": "SFX_SlotsGetReward",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_BraceCatTycoon"
+  },
+  "SFX_SlotsRewards": {
+    "name": "SFX_SlotsGetReward",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_BraceCatTycoon"
+  },
+  "SFX_Rewards": {
+    "name": "SFX_Rewards",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_Relieve"
+  },
+  "SFX_SwitchMode": {
+    "name": "SFX_SwitchMode",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_WillowCity"
+  },
+  "SFX_SlotsOpen": {
+    "name": "SFX_SlotsOpen",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_BraceMoat"
+  },
+  "SFX_ScratchCircle": {
+    "name": "SFX_ScratchCircle",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_AscribeSpider"
+  },
+  "SFX_LuckyWheelGet": {
+    "name": "SFX_LuckyWheelGet",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_LuckyWheelGet"
+  },
+  "SFX_LuckyWheelRoll": {
+    "name": "SFX_LuckyWheelRoll",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Game/SFX_LuckyWheelRoll"
+  },
+  "female1": {
+    "name": "female1",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (1)"
+  },
+  "female2": {
+    "name": "female2",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (2)"
+  },
+  "female3": {
+    "name": "female3",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (3)"
+  },
+  "female4": {
+    "name": "female4",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (4)"
+  },
+  "female5": {
+    "name": "female5",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (5)"
+  },
+  "female6": {
+    "name": "female6",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (6)"
+  },
+  "female7": {
+    "name": "female7",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (7)"
+  },
+  "female8": {
+    "name": "female8",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (8)"
+  },
+  "female9": {
+    "name": "female9",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (9)"
+  },
+  "female10": {
+    "name": "female10",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (10)"
+  },
+  "female11": {
+    "name": "female11",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (11)"
+  },
+  "female12": {
+    "name": "female12",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (12)"
+  },
+  "female13": {
+    "name": "female13",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (13)"
+  },
+  "female14": {
+    "name": "female14",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (14)"
+  },
+  "female15": {
+    "name": "female15",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (15)"
+  },
+  "female16": {
+    "name": "female16",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (16)"
+  },
+  "female17": {
+    "name": "female17",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (17)"
+  },
+  "female18": {
+    "name": "female18",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (18)"
+  },
+  "female19": {
+    "name": "female19",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (19)"
+  },
+  "female20": {
+    "name": "female20",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (20)"
+  },
+  "female21": {
+    "name": "female21",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (21)"
+  },
+  "female22": {
+    "name": "female22",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (22)"
+  },
+  "female23": {
+    "name": "female23",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (23)"
+  },
+  "female24": {
+    "name": "female24",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (24)"
+  },
+  "female25": {
+    "name": "female25",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (25)"
+  },
+  "female26": {
+    "name": "female26",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (26)"
+  },
+  "female27": {
+    "name": "female27",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (27)"
+  },
+  "female28": {
+    "name": "female28",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (28)"
+  },
+  "female29": {
+    "name": "female29",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (29)"
+  },
+  "female30": {
+    "name": "female30",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (30)"
+  },
+  "female31": {
+    "name": "female31",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (31)"
+  },
+  "female32": {
+    "name": "female32",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (32)"
+  },
+  "female33": {
+    "name": "female33",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (33)"
+  },
+  "female34": {
+    "name": "female34",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (34)"
+  },
+  "female35": {
+    "name": "female35",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (35)"
+  },
+  "female36": {
+    "name": "female36",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (36)"
+  },
+  "female37": {
+    "name": "female37",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (37)"
+  },
+  "female38": {
+    "name": "female38",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (38)"
+  },
+  "female39": {
+    "name": "female39",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (39)"
+  },
+  "female40": {
+    "name": "female40",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (40)"
+  },
+  "female41": {
+    "name": "female41",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (41)"
+  },
+  "female42": {
+    "name": "female42",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (42)"
+  },
+  "female43": {
+    "name": "female43",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (43)"
+  },
+  "female44": {
+    "name": "female44",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (44)"
+  },
+  "female45": {
+    "name": "female45",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (45)"
+  },
+  "female46": {
+    "name": "female46",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (46)"
+  },
+  "female47": {
+    "name": "female47",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (47)"
+  },
+  "female48": {
+    "name": "female48",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (48)"
+  },
+  "female49": {
+    "name": "female49",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (49)"
+  },
+  "female50": {
+    "name": "female50",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (50)"
+  },
+  "female51": {
+    "name": "female51",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (51)"
+  },
+  "female52": {
+    "name": "female52",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (52)"
+  },
+  "female53": {
+    "name": "female53",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (53)"
+  },
+  "female54": {
+    "name": "female54",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (54)"
+  },
+  "female55": {
+    "name": "female55",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (55)"
+  },
+  "female56": {
+    "name": "female56",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (56)"
+  },
+  "female57": {
+    "name": "female57",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (57)"
+  },
+  "female58": {
+    "name": "female58",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (58)"
+  },
+  "female59": {
+    "name": "female59",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (59)"
+  },
+  "female60": {
+    "name": "female60",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (60)"
+  },
+  "female61": {
+    "name": "female61",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (61)"
+  },
+  "female62": {
+    "name": "female62",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (62)"
+  },
+  "female63": {
+    "name": "female63",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (63)"
+  },
+  "female64": {
+    "name": "female64",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (64)"
+  },
+  "female65": {
+    "name": "female65",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (65)"
+  },
+  "female66": {
+    "name": "female66",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (66)"
+  },
+  "female67": {
+    "name": "female67",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (67)"
+  },
+  "female68": {
+    "name": "female68",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (68)"
+  },
+  "female69": {
+    "name": "female69",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (69)"
+  },
+  "female70": {
+    "name": "female70",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (70)"
+  },
+  "female71": {
+    "name": "female71",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (71)"
+  },
+  "female72": {
+    "name": "female72",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (72)"
+  },
+  "female73": {
+    "name": "female73",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (73)"
+  },
+  "female74": {
+    "name": "female74",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (74)"
+  },
+  "female75": {
+    "name": "female75",
+    "volume": 1.0,
+    "filePath": "Audio/UIMusic/Number/Thwart (75)"
+  }
+}

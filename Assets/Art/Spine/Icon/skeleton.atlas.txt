@@ -1,0 +1,111 @@
+
+skeleton.png
+size: 896,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bi
+  rotate: false
+  xy: 773, 2
+  size: 107, 129
+  orig: 387, 283
+  offset: 131, 120
+  index: -1
+book
+  rotate: true
+  xy: 2, 49
+  size: 218, 177
+  orig: 387, 283
+  offset: 59, 65
+  index: -1
+cca
+  rotate: false
+  xy: 363, 2
+  size: 124, 46
+  orig: 387, 283
+  offset: 135, 22
+  index: -1
+henji
+  rotate: false
+  xy: 319, 50
+  size: 62, 5
+  orig: 62, 6
+  offset: 0, 1
+  index: -1
+jinbi
+  rotate: false
+  xy: 671, 11
+  size: 41, 42
+  orig: 49, 43
+  offset: 4, 1
+  index: -1
+lrj_10113_tex_26
+  rotate: false
+  xy: 610, 102
+  size: 158, 165
+  orig: 253, 253
+  offset: 53, 37
+  index: -1
+p
+  rotate: true
+  xy: 181, 50
+  size: 217, 136
+  orig: 387, 283
+  offset: 87, 99
+  index: -1
+ph
+  rotate: false
+  xy: 770, 133
+  size: 124, 134
+  orig: 129, 144
+  offset: 0, 10
+  index: -1
+qianm
+  rotate: true
+  xy: 485, 71
+  size: 196, 123
+  orig: 196, 123
+  offset: 0, 0
+  index: -1
+s
+  rotate: false
+  xy: 630, 55
+  size: 141, 45
+  orig: 387, 283
+  offset: 98, 84
+  index: -1
+shop
+  rotate: true
+  xy: 319, 57
+  size: 210, 164
+  orig: 387, 283
+  offset: 71, 78
+  index: -1
+shopzi
+  rotate: false
+  xy: 489, 21
+  size: 139, 48
+  orig: 139, 48
+  offset: 0, 0
+  index: -1
+ss
+  rotate: false
+  xy: 2, 2
+  size: 202, 45
+  orig: 387, 283
+  offset: 96, 62
+  index: -1
+zi
+  rotate: false
+  xy: 206, 2
+  size: 155, 46
+  orig: 387, 283
+  offset: 90, 44
+  index: -1
+zs
+  rotate: true
+  xy: 630, 10
+  size: 43, 39
+  orig: 49, 43
+  offset: 2, 3
+  index: -1

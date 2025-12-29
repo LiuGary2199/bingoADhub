@@ -1,0 +1,104 @@
+
+tuzi.png
+size: 534,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b
+  rotate: false
+  xy: 161, 18
+  size: 21, 23
+  orig: 22, 24
+  offset: 1, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 43
+  size: 202, 224
+  orig: 202, 224
+  offset: 0, 0
+  index: -1
+bxcxn
+  rotate: true
+  xy: 479, 184
+  size: 83, 50
+  orig: 85, 52
+  offset: 1, 1
+  index: -1
+daf
+  rotate: false
+  xy: 387, 129
+  size: 90, 138
+  orig: 90, 185
+  offset: 0, 0
+  index: -1
+erduo
+  rotate: false
+  xy: 206, 8
+  size: 126, 86
+  orig: 131, 86
+  offset: 0, 0
+  index: -1
+erduo2
+  rotate: false
+  xy: 334, 18
+  size: 122, 76
+  orig: 130, 86
+  offset: 8, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 126, 9
+  size: 32, 33
+  orig: 34, 33
+  offset: 1, 0
+  index: -1
+eye3
+  rotate: false
+  xy: 387, 96
+  size: 28, 31
+  orig: 28, 31
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 206, 96
+  size: 179, 171
+  orig: 179, 171
+  offset: 0, 0
+  index: -1
+fdc
+  rotate: false
+  xy: 62, 18
+  size: 62, 23
+  orig: 74, 24
+  offset: 12, 1
+  index: -1
+sg
+  rotate: true
+  xy: 2, 2
+  size: 39, 58
+  orig: 41, 62
+  offset: 1, 2
+  index: -1
+yachi
+  rotate: false
+  xy: 417, 103
+  size: 26, 24
+  orig: 26, 26
+  offset: 0, 1
+  index: -1
+yanbai
+  rotate: true
+  xy: 479, 130
+  size: 52, 49
+  orig: 53, 49
+  offset: 0, 0
+  index: -1
+zs
+  rotate: false
+  xy: 458, 4
+  size: 74, 123
+  orig: 74, 123
+  offset: 0, 0
+  index: -1

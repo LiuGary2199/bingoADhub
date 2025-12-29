@@ -1,0 +1,103 @@
+{
+  "ConfigInfo": [
+    {
+      "Key": "\u672C\u914D\u7F6E\u6587\u4EF6\u8BF4\u660E"
+    },
+    {
+      "Key": "HomeBlink",
+      "Value": "UIPanel/HomeBlink"
+    },
+    {
+      "Key": "EasyBlink",
+      "Value": "UIPanel/EasyBlink"
+    },
+    {
+      "Key": "WorshipBlink",
+      "Value": "UIPanel/WorshipBlink"
+    },
+    {
+      "Key": "PinonBlink",
+      "Value": "UIPanel/Store/PinonBlink"
+    },
+    {
+      "Key": "ConformBlink",
+      "Value": "UIPanel/Store/ConformBlink"
+    },
+    {
+      "Key": "LeakySpeckBlink",
+      "Value": "UIPanel/DailyTasks/LeakySpeckBlink"
+    },
+    {
+      "Key": "AscribeEasyBlink",
+      "Value": "UIPanel/ScratchCard/AscribeEasyBlink"
+    },
+    {
+      "Key": "AscribeEasyTycoonHaunt",
+      "Value": "UIPanel/ScratchCard/AscribeEasyTycoonHaunt"
+    },
+    {
+      "Key": "TraceBlink",
+      "Value": "UIPanel/TraceBlink"
+    },
+    {
+      "Key": "CousinBlink",
+      "Value": "UIPanel/CousinBlink"
+    },
+    {
+      "Key": "ThickBathBeamBlink",
+      "Value": "UIPanel/ThickBathBeamBlink"
+    },
+    {
+      "Key": "Death",
+      "Value": "UIPanel/Common/Death"
+    },
+    {
+      "Key": "CharyBlink",
+      "Value": "UIPanel/Common/CharyBlink"
+    },
+    {
+      "Key": "ResilientBlink",
+      "Value": "UIPanel/Turntable/ResilientBlink"
+    },
+    {
+      "Key": "ResilientTycoonHaunt",
+      "Value": "UIPanel/Turntable/ResilientTycoonHaunt"
+    },
+    {
+      "Key": "FocusTycoonHaunt",
+      "Value": "UIPanel/FocusTycoonHaunt"
+    },
+    {
+      "Key": "CashOutPanel",
+      "Value": "UIPanel/CashOutPanel"
+    },
+    {
+      "Key": "CouldLeaveBlink",
+      "Value": "UIPanel/CouldLeaveBlink"
+    },
+    {
+      "Key": "VeryOrHaunt",
+      "Value": "UIPanel/VeryOrHaunt"
+    },
+    {
+      "Key": "BraceBlink",
+      "Value": "UIPanel/Slots/BraceBlink"
+    },
+    {
+      "Key": "PendantBlink",
+      "Value": "UIPanel/PendantBlink"
+    },
+    {
+      "Key": "AgoRarefyBeamBlink",
+      "Value": "UIPanel/AgoRarefyBeamBlink"
+    },
+    {
+      "Key": "LuckyWheelPanel",
+      "Value": "UIPanel/LuckyWheelPanel"
+    },
+    {
+      "Key": "TransitionPanel",
+      "Value": "UIPanel/TransitionPanel"
+    }
+  ]
+}

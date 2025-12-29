@@ -1,0 +1,139 @@
+
+1.png
+size: 1357,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Noise
+  rotate: true
+  xy: 749, 2
+  size: 215, 219
+  orig: 253, 253
+  offset: 17, 16
+  index: -1
+SpotLight
+  rotate: true
+  xy: 1115, 150
+  size: 250, 106
+  orig: 253, 127
+  offset: 3, 12
+  index: -1
+bi
+  rotate: false
+  xy: 859, 219
+  size: 254, 181
+  orig: 256, 183
+  offset: 1, 1
+  index: -1
+di
+  rotate: false
+  xy: 1195, 402
+  size: 110, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+duibab
+  rotate: false
+  xy: 859, 402
+  size: 334, 112
+  orig: 336, 114
+  offset: 1, 1
+  index: -1
+g_04_00000_00
+  rotate: false
+  xy: 1107, 55
+  size: 94, 93
+  orig: 178, 158
+  offset: 41, 32
+  index: -1
+hua
+  rotate: false
+  xy: 1203, 10
+  size: 62, 60
+  orig: 62, 60
+  offset: 0, 0
+  index: -1
+lvse
+  rotate: false
+  xy: 970, 82
+  size: 135, 135
+  orig: 136, 136
+  offset: 0, 1
+  index: -1
+lvse_1
+  rotate: false
+  xy: 1274, 3
+  size: 72, 72
+  orig: 136, 136
+  offset: 62, 64
+  index: -1
+lvse_2
+  rotate: false
+  xy: 1203, 72
+  size: 69, 76
+  orig: 136, 136
+  offset: 65, 2
+  index: -1
+lvse_3
+  rotate: false
+  xy: 970, 8
+  size: 92, 72
+  orig: 136, 136
+  offset: 0, 1
+  index: -1
+lvse_4
+  rotate: true
+  xy: 1274, 77
+  size: 73, 71
+  orig: 136, 136
+  offset: 1, 64
+  index: -1
+maozi
+  rotate: false
+  xy: 511, 253
+  size: 346, 261
+  orig: 346, 261
+  offset: 0, 0
+  index: -1
+mz_2
+  rotate: false
+  xy: 511, 14
+  size: 236, 237
+  orig: 253, 253
+  offset: 10, 7
+  index: -1
+quan_00
+  rotate: false
+  xy: 2, 7
+  size: 507, 507
+  orig: 507, 507
+  offset: 0, 0
+  index: -1
+x2
+  rotate: false
+  xy: 1307, 470
+  size: 46, 44
+  orig: 48, 46
+  offset: 1, 1
+  index: -1
+x4
+  rotate: false
+  xy: 749, 223
+  size: 29, 28
+  orig: 31, 30
+  offset: 1, 1
+  index: -1
+zise
+  rotate: true
+  xy: 1223, 266
+  size: 134, 132
+  orig: 136, 136
+  offset: 0, 4
+  index: -1
+zise_00000
+  rotate: false
+  xy: 1223, 152
+  size: 110, 112
+  orig: 136, 136
+  offset: 12, 14
+  index: -1

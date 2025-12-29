@@ -1,0 +1,62 @@
+
+chouka.png
+size: 925,581
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: true
+  xy: 470, 257
+  size: 322, 129
+  orig: 322, 130
+  offset: 0, 1
+  index: -1
+huang
+  rotate: false
+  xy: 2, 236
+  size: 232, 343
+  orig: 232, 343
+  offset: 0, 0
+  index: -1
+lansa
+  rotate: true
+  xy: 2, 2
+  size: 232, 343
+  orig: 232, 343
+  offset: 0, 0
+  index: -1
+lrj_10113_tex_17
+  rotate: true
+  xy: 689, 44
+  size: 202, 211
+  orig: 256, 256
+  offset: 27, 24
+  index: -1
+paidui1
+  rotate: false
+  xy: 601, 470
+  size: 322, 109
+  orig: 323, 110
+  offset: 0, 1
+  index: -1
+zi
+  rotate: false
+  xy: 236, 236
+  size: 232, 343
+  orig: 232, 343
+  offset: 0, 0
+  index: -1
+zi_00000
+  rotate: true
+  xy: 601, 248
+  size: 220, 312
+  orig: 232, 343
+  offset: 6, 15
+  index: -1
+zm
+  rotate: true
+  xy: 347, 5
+  size: 229, 340
+  orig: 232, 343
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,130 @@
+﻿/**
+ * 
+ * 音乐类型管理的枚举列表
+ * 
+ * **/
+
+//所有音乐名称的枚举列表
+
+public class PinonZone
+{
+    //ui使用的音乐音效
+    public enum UIMusic
+    {
+        female1 = 1,
+        female2 = 2,
+        female3 = 3,
+        female4 = 4,
+        female5 = 5,
+        female6 = 6,
+        female7 = 7,
+        female8 = 8,
+        female9 = 9,
+        female10 = 10,
+        female11 = 11,
+        female12 = 12,
+        female13 = 13,
+        female14 = 14,
+        female15 = 15,
+        female16 = 16,
+        female17 = 17,
+        female18 = 18,
+        female19 = 19,
+        female20 = 20,
+        female21 = 21,
+        female22 = 22,
+        female23 = 23,
+        female24 = 24,
+        female25 = 25,
+        female26 = 26,
+        female27 = 27,
+        female28 = 28,
+        female29 = 29,
+        female30 = 30,
+        female31 = 31,
+        female32 = 32,
+        female33 = 33,
+        female34 = 34,
+        female35 = 35,
+        female36 = 36,
+        female37 = 37,
+        female38 = 38,
+        female39 = 39,
+        female40 = 40,
+        female41 = 41,
+        female42 = 42,
+        female43 = 43,
+        female44 = 44,
+        female45 = 45,
+        female46 = 46,
+        female47 = 47,
+        female48 = 48,
+        female49 = 49,
+        female50 = 50,
+        female51 = 51,
+        female52 = 52,
+        female53 = 53,
+        female54 = 54,
+        female55 = 55,
+        female56 = 56,
+        female57 = 57,
+        female58 = 58,
+        female59 = 59,
+        female60 = 60,
+        female61 = 61,
+        female62 = 62,
+        female63 = 63,
+        female64 = 64,
+        female65 = 65,
+        female66 = 66,
+        female67 = 67,
+        female68 = 68,
+        female69 = 69,
+        female70 = 70,
+        female71 = 71,
+        female72 = 72,
+        female73 = 73,
+        female74 = 74,
+        female75 = 75,
+
+
+        None,
+        Sound_GoldCoin,
+        Sound_OneArmBandit,
+        Sound_PopShow,
+        Sound_UIButton,
+
+        BGM_Main,
+        BGM_Game,
+        SFX_ReadyGo,
+        SFX_GetCoin,
+        SFX_GetDiamond,
+        SFX_GetScratch,
+        SFX_GetBingoCard,
+        SFX_RoundOver,
+        SFX_Retry,
+        SFX_QuickEnergy,
+        SFX_WandSwitch,
+        SFX_PickPoker,
+        SFX_SlotsRotate,
+        SFX_SlotsGetReward,
+        SFX_SlotsRewards,
+        SFX_Rewards,
+        SFX_SwitchMode,
+        SFX_SlotsOpen,
+        SFX_ScratchCircle,
+        SFX_LuckyWheelGet,
+        SFX_LuckyWheelRoll,
+    }
+
+    //场景中的音效，包括场景中所有音效，包括背景音效
+    public enum SceneMusic
+    {
+        None,
+        SFX_Duab,
+        SFX_BingoAct,
+        SFX_Bingo,
+    }
+
+}
+

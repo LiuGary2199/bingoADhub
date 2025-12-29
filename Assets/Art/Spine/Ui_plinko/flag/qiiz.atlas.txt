@@ -1,0 +1,20 @@
+
+qiiz.png
+size: 1070,425
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dxnhnhj
+  rotate: true
+  xy: 543, 2
+  size: 421, 525
+  orig: 421, 525
+  offset: 0, 0
+  index: -1
+sgz
+  rotate: true
+  xy: 2, 6
+  size: 417, 539
+  orig: 417, 539
+  offset: 0, 0
+  index: -1
